@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Anonymous audio demo for DualEmotionBench.">
+  <title>DualEmotionBench | Audio Demo</title>
+  <style>
+    :root {
+      --ink: #172033;
+      --muted: #607089;
+      --line: #dce4ef;
+      --panel: #ffffff;
+      --wash: #f3f7fb;
+      --accent: #5b3cc4;
+      --accent-soft: #efeaff;
+      --teal: #007d78;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--wash);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      line-height: 1.55;
+    }
+    .wrap { width: min(1120px, calc(100% - 40px)); margin: 0 auto; }
+    header {
+      color: #fff;
+      background: radial-gradient(circle at 88% 10%, #8c75e7 0, rgba(140,117,231,0) 34%), linear-gradient(125deg, #172033, #25265d);
+      padding: 64px 0 52px;
+    }
+    .eyebrow { margin: 0 0 11px; color: #cfc7ff; font-size: .76rem; font-weight: 750; letter-spacing: .16em; text-transform: uppercase; }
+    h1 { margin: 0; font-size: clamp(2rem, 5vw, 3.9rem); letter-spacing: -.055em; line-height: 1.02; }
+    .subtitle { max-width: 760px; margin: 19px 0 0; color: #e4e7fa; font-size: 1.06rem; }
+    main { padding: 38px 0 64px; }
+    .note {
+      display: grid; grid-template-columns: 8px 1fr; gap: 16px; margin-bottom: 42px; padding: 17px 20px; border: 1px solid #d9e7e6;
+      border-radius: 12px; background: #f4fbfa; color: #315754; font-size: .94rem;
+    }
+    .note::before { content: ""; border-radius: 8px; background: var(--teal); }
+    section { margin-top: 42px; }
+    .section-head { display: flex; align-items: end; justify-content: space-between; gap: 20px; margin-bottom: 18px; }
+    h2 { margin: 0; font-size: 1.38rem; letter-spacing: -.025em; }
+    .count { margin: 0; color: var(--muted); font-size: .9rem; }
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    .card { display: flex; flex-direction: column; min-height: 268px; padding: 22px; border: 1px solid var(--line); border-radius: 15px; background: var(--panel); box-shadow: 0 4px 16px rgba(27, 44, 81, .04); }
+    .tag { display: inline-block; align-self: flex-start; padding: 4px 9px; border-radius: 99px; color: var(--accent); background: var(--accent-soft); font-size: .73rem; font-weight: 760; letter-spacing: .05em; }
+    h3 { margin: 15px 0 8px; font-size: 1.06rem; }
+    .transition { color: var(--accent); font-weight: 700; }
+    .sentence { margin: 0; color: #4d5b6d; font-family: Georgia, "Times New Roman", serif; font-size: .96rem; }
+    audio { width: 100%; margin-top: auto; padding-top: 21px; }
+    footer { padding: 24px 0 36px; border-top: 1px solid var(--line); color: var(--muted); font-size: .82rem; }
+    @media (max-width: 700px) { .wrap { width: min(100% - 28px, 1120px); } header { padding: 48px 0 40px; } .grid { grid-template-columns: 1fr; } .section-head { align-items: start; flex-direction: column; gap: 3px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <p class="eyebrow">Anonymous review audio demo</p>
+      <h1>DualEmotionBench</h1>
+      <p class="subtitle">Representative bilingual recordings for intra-utterance emotion transition evaluation.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="note">These samples are provided solely for anonymous review. Each clip is a recorded dataset utterance; the displayed labels denote the intended opening and ending emotions.</div>
+
+    <section aria-labelledby="zh-title">
+      <div class="section-head"><div><h2 id="zh-title">Chinese recordings</h2></div><p class="count">6 representative samples</p></div>
+      <div class="grid">
+        <article class="card"><span class="tag">ZH-03</span><h3><span class="transition">Sadness → Anger</span></h3><p class="sentence" lang="zh-CN">我攥着这份耗尽心血完成的报告，泪眼朦胧，它本该让我骄傲，此刻却只化想要砸碎什么的冲动。</p><audio controls preload="metadata"><source src="assets/audio/zh_003.wav" type="audio/wav">Your browser does not support audio playback.</audio></article>
+        <article class="card"><span class="tag">ZH-13</span><h3><span class="transition">Happiness → Anger</span></h3><p class="sentence" lang="zh-CN">我兴奋地转着椅子庆祝方案通过，却突然指尖用力掐住掌心，要不是那群外行指手画脚，这本该是件杰作。</p><audio controls preload="metadata"><source src="assets/audio/zh_013.wav" type="audio/wav">Your browser does not support audio playback.</audio></article>
+        <article class="card"><span class="tag">ZH-34</span><h3><span class="transition">Happiness → Sadness</span></h3><p class="sentence" lang="zh-CN">整理着你留下的手稿，我的嘴角终于扬起释然的弧度，泪水却无声地浸透了刚被你写满批注的最后一页。</p><audio controls preload="metadata"><source src="assets/audio/zh_034.wav" type="audio/wav">Your browser does not support audio playback.</audio></article>
+        <article class="card"><span class="tag">ZH-48</span><h3><span class="transition">Fear → Sadness</span></h3><p class="sentence" lang="zh-CN">大晚上听到了奇怪的叫声，走近一看，原来是只受伤的可怜小狗。</p><audio controls preload="metadata"><source src="assets/audio/zh_048.wav" type="audio/wav">Your browser does not support audio playback.</audio></article>
+        <article class="card"><span class="tag">ZH-59</span><h3><span class="transition">Sadness → Disgust</span></h3><p class="sentence" lang="zh-CN">我强忍着泪水挥手告别，却在转身后立刻擦掉他碰过的地方，那混合着解脱与恶心的感觉让我几乎作呕。</p><audio controls preload="metadata"><source src="assets/audio/zh_059.wav" type="audio/wav">Your browser does not support audio playback.</audio></article>
+        <article class="card"><span class="tag">ZH-72</span><h3><span class="transition">Happiness → Surprise</span></h3><p class="sentence" lang="zh-CN">看着屏幕上那份几乎完美的方案，我心头一热，这居然是我想出来的。</p><audio controls preload="metadata"><source src="assets/audio/zh_072.wav" type="audio/wav">Your browser does not support audio playback.</audio></article>
+      </div>
+    </section>
+
+    <section aria-labelledby="en-title">
+      <div class="section-head"><div><h2 id="en-title">English recordings</h2></div><p class="count">4 representative samples</p></div>
+      <div class="grid">
+        <article class="card"><span class="tag">EN-08</span><h3><span class="transition">Happiness → Fear</span></h3><p class="sentence">When I finally found the notebook she left behind in the midst of this utter ruin, a deliriously joyful warmth instantly flooded through my entire being. But upon turning the first page, a wave of icy dread seized my heart.</p><audio controls preload="metadata"><source src="assets/audio/en_008.wav" type="audio/wav">Your browser does not support audio playback.</audio></article>
+        <article class="card"><span class="tag">EN-15</span><h3><span class="transition">Happiness → Anger</span></h3><p class="sentence">As I looked at the winning design on the screen, a proud smile spread across my face. He couldn't help but blurt out a furious curse; this achievement should have been realized much earlier!</p><audio controls preload="metadata"><source src="assets/audio/en_015.wav" type="audio/wav">Your browser does not support audio playback.</audio></article>
+        <article class="card"><span class="tag">EN-18</span><h3><span class="transition">Anger → Surprise</span></h3><p class="sentence">My meticulously planned blueprint for the future has been completely upended by this sudden turn of events; I am utterly shocked and... Uncontrollable rage welled up inside me.</p><audio controls preload="metadata"><source src="assets/audio/en_018.wav" type="audio/wav">Your browser does not support audio playback.</audio></article>
+        <article class="card"><span class="tag">EN-42</span><h3><span class="transition">Happiness → Sadness</span></h3><p class="sentence">I clutch this hard-earned letter of admission in my hand; I have finally succeeded! Thinking of the days gone by, tears would not stop flowing.</p><audio controls preload="metadata"><source src="assets/audio/en_042.wav" type="audio/wav">Your browser does not support audio playback.</audio></article>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap">DualEmotionBench · Anonymous review demo</div></footer>
+</body>
+</html>
